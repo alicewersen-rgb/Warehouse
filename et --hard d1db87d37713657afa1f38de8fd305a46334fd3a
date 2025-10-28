@@ -1,0 +1,125 @@
+[33mcommit d1db87d37713657afa1f38de8fd305a46334fd3a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Alice Wersén <alicewersen@hotmail.com>
+Date:   Sun Oct 26 22:16:20 2025 +0100
+
+    Implement basic classes: Category, Product, FoodProduct, ElectronicsProduct, Warehouse
+
+[33mcommit 45fb24a7ed3e206a7647393069d8e3287b1d4121[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: github-classroom[bot] <66690702+github-classroom[bot]@users.noreply.github.com>
+Date:   Sat Oct 25 21:19:19 2025 +0000
+
+    Setting up GitHub Classroom Feedback
+
+[33mcommit 00808e22d2ff2b1b924b9dbb44c574cccf18466b[m[33m ([m[1;31morigin/feedback[m[33m)[m
+Author: github-classroom[bot] <66690702+github-classroom[bot]@users.noreply.github.com>
+Date:   Sat Oct 25 21:19:18 2025 +0000
+
+    GitHub Classroom Feedback
+
+[33mcommit d1f0a89b23f840bc02a227d7415f499506514890[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Tue Oct 14 09:56:29 2025 +0200
+
+    Adding missing testmethods
+
+[33mcommit e00cab50056872ab03a7cf6ddf3402dc82a48f7f[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Tue Sep 30 15:41:28 2025 +0200
+
+    Prevent concurrency race condition
+
+[33mcommit 1ee766b73dd14464146596b23dd4d9090b4a7991[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Tue Sep 30 15:21:01 2025 +0200
+
+    Remove duplicate code
+
+[33mcommit f02f2d9df28b44469fc31cdced312875d94ae1ce[m
+Merge: c57c43d 589f9de
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Tue Sep 30 08:43:46 2025 +0200
+
+    Merge pull request #4 from ithsjava25/dependabot/github_actions/actions-deps-d49115c731
+    
+    Bump actions/github-script from 7 to 8 in the actions-deps group
+
+[33mcommit c57c43d2aa54d51af3345d462fd1e756ecd2fa95[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Tue Sep 30 08:42:10 2025 +0200
+
+    Add background story to README.md
+
+[33mcommit 589f9de6d3db1230e6ef8d88f5f8fbfde9d479a7[m
+Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>
+Date:   Mon Sep 29 17:46:28 2025 +0000
+
+    Bump actions/github-script from 7 to 8 in the actions-deps group
+    
+    Bumps the actions-deps group with 1 update: [actions/github-script](https://github.com/actions/github-script).
+    
+    
+    Updates `actions/github-script` from 7 to 8
+    - [Release notes](https://github.com/actions/github-script/releases)
+    - [Commits](https://github.com/actions/github-script/compare/v7...v8)
+    
+    ---
+    updated-dependencies:
+    - dependency-name: actions/github-script
+      dependency-version: '8'
+      dependency-type: direct:production
+      update-type: version-update:semver-major
+      dependency-group: actions-deps
+    ...
+    
+    Signed-off-by: dependabot[bot] <support@github.com>
+
+[33mcommit 778d9cb4a12c7eb20cf52473cdcaf545cc45710c[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Sun Sep 28 15:21:33 2025 +0200
+
+    Add maven wrapper and tests
+
+[33mcommit b9d6ccb2093d7759455e96493c31b9460ec1e52a[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Sun Sep 28 14:45:11 2025 +0200
+
+    Add tests
+
+[33mcommit de0886b11cb487e26c345631c3d82f7d83234ca3[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Sun Sep 28 12:25:05 2025 +0200
+
+    Updated classroom.yml
+    
+    (cherry picked from commit f03f8e4f953b096937b64ea07a37017c6cbb2278)
+
+[33mcommit 108b47c8b689eb6852e36648cad27bb84b433b1b[m
+Author: Martin Blomberg <martin.blomberg@outlook.com>
+Date:   Sun Sep 28 12:30:59 2025 +0200
+
+    Updated classroom.yml
+    
+    Bump org.assertj:assertj-core in the maven-deps group
+    
+    Bumps the maven-deps group with 1 update: [org.assertj:assertj-core](https://github.com/assertj/assertj).
+    
+    Updates `org.assertj:assertj-core` from 3.27.5 to 3.27.6
+    - [Release notes](https://github.com/assertj/assertj/releases)
+    - [Commits](https://github.com/assertj/assertj/compare/assertj-build-3.27.5...assertj-build-3.27.6)
+    
+    ---
+    updated-dependencies:
+    - dependency-name: org.assertj:assertj-core
+      dependency-version: 3.27.6
+      dependency-type: direct:development
+      update-type: version-update:semver-patch
+      dependency-group: maven-deps
+    ...
+    
+    Signed-off-by: dependabot[bot] <support@github.com>
+
+[33mcommit 57126eb26eb6c1d2d9655755ee5c232f10ef9d92[m
+Author: github-classroom[bot] <66690702+github-classroom[bot]@users.noreply.github.com>
+Date:   Sat Sep 27 16:22:29 2025 +0000
+
+    Updated classroom.yml
