@@ -1,4 +1,4 @@
-// Represents an electronic product with shipping cost rules and warranty
+/** Represents an electronic product with shipping cost rules and warranty. */
 
 package com.example;
 
